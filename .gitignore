@@ -1,0 +1,23 @@
+# ── Web ───────────────────────────────────────────────────────────────
+node_modules/
+.env
+.env.*
+*.log
+
+# Estado y secretos locales de Supabase CLI (nunca se versionan)
+web/supabase/.temp/
+web/supabase/.branches/
+
+# ── Android (android-app/) ────────────────────────────────────────────
+# El proyecto nativo tiene su propio .gitignore en
+# android-app/android/.gitignore (cubre build/, .gradle/, local.properties,
+# *.apk, assets/public, capacitor-cordova-android-plugins, etc.).
+android-app/node_modules/
+android-app/gradle_build.log
+android-app/*.apk
+android-app/*.aab
+
+# ── Sistema ───────────────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+.DS_Store

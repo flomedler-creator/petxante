@@ -1,0 +1,70 @@
+PROMPT PARA LA SIGUIENTE SESIÓN — PETXANTE, FASE 1 (copiar tal cual)
+
+Proyecto: C:\Users\Usuario\Desktop\PETXANTE. RPG de criaturas con GPS ambientado en Vilamarxant. Compañero: Nimbu (criatura de agua). Web estática con módulos ES (sin build), pruebas en Node (npm test), guardado en localStorage (esquema v3), cuentas/Supabase local, sin git. Versión actual 0.17.0, 159 pruebas en verde. Motor sin DOM en js/motor, js/datos, js/nucleo, js/mundo; vistas en js/interfaz; entrada js/principal.js. Textos, nombres y comentarios en español. No romper partidas guardadas.
+
+REGLA PRINCIPAL PARA NO GASTAR TOKENS EN LECTURA
+- NO leas README.md, overhaul.md ni docs/modelo_datos.md completos. Este prompt contiene todo lo necesario para ejecutar la Fase 1.
+- Único documento de apoyo: docs/plan_fase1_borrador.md (138 líneas) y, solo si necesitas una cifra o redacción exacta, busca la sección concreta de overhaul.md con grep (por ejemplo §4.4, §5.3) y lee solo esas líneas.
+- Primer paso obligatorio: ejecutar "npm test" para verificar la línea base (159 en verde). Después empieza a editar inmediatamente. No releas archivos completos que no vayas a modificar; abre solo las funciones concretas que toques.
+- Al terminar cada bloque (datos, motor, núcleo, interfaz), ejecuta "npm test" y corrige antes de seguir.
+
+OBJETIVO: Implementar la Fase 1 completa del overhaul (rediseño de progresión de Nimbu) con este alcance ampliado: incluye además la eliminación total del equipo y del entrenamiento (antes Fase 3).
+
+1) DATOS
+- Crear js/datos/clases.js: exportar CLASES, ORDEN_CLASES = ['tanque','guerrero','mago','agil','equilibrado'] y obtenerClase(id) con repliegue a 'equilibrado'. Cada clase: id, nombre, descripcion, crecimiento (referencia numérica por nivel para los 6 stats: vida, fuerza, inteligencia, resistencia, agilidad, energia) y etiquetas cualitativas (+++/++/+/−) para la pantalla de mejora.
+- js/datos/especies.js: quitar "arquetipo"; añadir "clase" y "energia" en base y crecimiento (6 stats en base/crecimiento). Asignación propuesta (base / crecimiento de energía): nimbu, nimbu_evo, nimbu_evo2, nimbu_evo_final = equilibrado con energía 20/1.6, 22/1.8, 24/2.0, 26/2.2; vorak = agil 16/1.4; mopi = mago 22/1.8; nerumi = agil 18/1.5; pedregol = tanque 16/1.4; rocadrilo = tanque 16/1.4; ascuin = mago 20/1.6; ignis = guerrero (o mago según simulación) 24/2.0. Las especies ya no tienen arquetipo ni defensa como stat: 6 stats = vida, fuerza, inteligencia, resistencia, agilidad, energia.
+- Borrar js/datos/arquetipos.js (solo lo importaban js/motor/combate.js y js/interfaz/vista_mapa.js).
+- js/datos/objetos.js: borrar ESPACIOS_EQUIPO, EQUIPO y las 2 recetas de equipo (casco_cuero, amuleto_bruma). RECOMPENSAS_JEFE.ignis queda sin objeto: primera { oro: 500, objetos: [] }, posterior { oro: 80, objetos: [] }. obtenerObjeto busca en CONSUMIBLES, POCIONES, MATERIALES. Revisar DROPS por si referencian equipo.
+- js/datos/habilidades.js: añadir "recuperaEnergia" a una habilidad de apoyo de agua (p. ej. charco_de_consuelo). golpe_basico (habilidad 0) es física, coste 0 y da +10 de energía al usarse (ENERGIA_GOLPE_BASICO).
+
+2) CONSTANTES (js/nucleo/constantes.js)
+- VERSION = '0.18.0'.
+- Añadir: PUNTOS_LIBRES_POR_NIVEL = 2; VALOR_PUNTO = { vida: 8, fuerza: 2, inteligencia: 2, resistencia: 2, agilidad: 2, energia: 4 }; COEF_MITIGACION = 0.55; REGEN_ENERGIA_PCT = 0.05; ENERGIA_GOLPE_BASICO = 10; ENERGIA_ESQUIVA = 5; ENERGIA_VICTORIA = 20; PROB_ESQUIVA_MAX = 0.3.
+- Eliminar PUNTOS_HABILIDAD_POR_NIVEL y CURACION_SUBIR_NIVEL (actualizar pruebas y UI que los usen).
+
+3) MOTOR
+- js/motor/atributos.js: 6 stats (vida, fuerza, inteligencia, resistencia, agilidad, energia); saludMax = vida * 10; energiaMax = energia; sin entrenamiento, sin equipo, sin arquetipo, sin stat "defensa" ni "velocidad" derivada. Mantener firma compatible o simplificar a ({ especie, nivel, multiplicadorRitmo }) y actualizar llamadas. Eliminar ENTRENAMIENTO_MAXIMO. Adaptar poderBaseAtaque.
+- js/motor/velocidad.js: iniciativa/orden por diferencia de Agilidad entre combatientes; esquiva = probabilidad por diferencia de Agilidad con tope PROB_ESQUIVA_MAX (0.3). Coste de esquivar: ENERGIA_ESQUIVA (5) si hay energía; comportamiento sin energía a decidir de forma simple y documentada. Sin entrenamiento ni equipo.
+- js/motor/combate.js: esDanioEspecial(habilidad) = categoria === 'especial' o, si no tiene categoria, elemento !== 'normal'. Daño físico escala con Fuerza; especial con Inteligencia. Resistencia única mitiga ambos con COEF_MITIGACION (fuera defensa*0.55 + resistencia*0.25 y fuera FACTORES_ARQUETIPO). energiaMax = atributos.energiaMax; regeneración por turno = 5 % del máximo (REGEN_ENERGIA_PCT), fuera REGEN_ENERGIA_POR_TURNO = 3. Bonos de energía: +10 al usar golpe_basico, +5 al esquivar, +20 al ganar el combate. Soportar habilidades con recuperaEnergia (suma ese valor al usarlas). crearCombate deja de recibir entrenamiento/equipo. pronosticoHabilidad y ejecutarTurno actualizados. Tope de energía al máximo.
+- js/motor/progresion.js: otorgarXp ya no muta puntosHabilidad ni devuelve saludGanada fija; devuelve { nivel, xp, nivelesGanados, puntosLibres, mejoras } donde mejoras = { stat: { antes, despues } } de los 6 stats (o helper resumenSubidaNivel). El crecimiento automático por nivel lo marca la clase de la especie. Eliminar SALUD_POR_NIVEL = 10.
+
+4) NÚCLEO
+- js/nucleo/estado.js: ESQUEMA_PARTIDA = 4. crearNimbuInicial con puntosLibres: 0 y puntosAsignados: { vida:0, fuerza:0, inteligencia:0, resistencia:0, agilidad:0, energia:0 }; sin puntosHabilidad, entrenamiento ni equipo. sanearPartida sanea puntosLibres y puntosAsignados (nunca negativos, enteros) y calcula atributos sin entrenamiento ni equipo.
+- DECISIÓN A CONFIRMAR UNA VEZ (leer solo overhaul.md §5.3): el borrador proponía puntosLibres = 0 al migrar, pero §5.3 exige que la migración v3→v4 convierta los puntos antiguos 1:1: puntosLibres = puntosHabilidad + entrenamiento (y así no se pierden puntos). Si §5.3 lo confirma, aplicar 1:1; si no, aplicar 0. Anotar lo decidido en overhaul.md §10.
+- js/nucleo/guardado.js: añadir migración 4 en MIGRACIONES (la clave 3): borra puntosHabilidad, entrenamiento y equipo de nimbu; añade puntosLibres (según la decisión anterior) y puntosAsignados a 0; del inventario elimina los ids que eran de EQUIPO con una lista literal embebida en la migración (ids de los 6 objetos de equipo de 0.17.0; léelos una vez de objetos.js antes de borrarlos o del borrador). Mantener intactas las migraciones 0, 1 y 2.
+
+5) INVENTARIO Y ADMIN
+- js/motor/inventario.js: fuera esEquipo, equipoVacio, sanearEquipo, equipar, desequipar, ramas equipo_unico y tipo 'equipo'; el saneo descarta ids desconocidos.
+- js/motor/admin.js: fuera CATALOGOS_ADMIN.equipo y entrenarAlMaximo; subirNivel y ponerNivel otorgan puntosLibres por nivel (PUNTOS_LIBRES_POR_NIVEL); añadir darPuntosLibres(n) si se quiere atajo de pruebas.
+
+6) INTERFAZ Y PRINCIPAL
+- Nuevo js/interfaz/vista_subida_nivel.js + <div id="subida-nivel-modal" class="modal oculto"> en index.html y estilos en css/estilo.css: nivel, stats antes/después, puntos automáticos por clase y puntos libres con botón + por stat (ctx.asignarPuntoLibre(stat)) y botón Confirmar. Al subir de nivel por GPS o combate, si puntosLibres > 0, abrir la pantalla (función en principal.js).
+- js/principal.js: otorgarXp ya no toca puntosHabilidad; quitar entrenar, equiparDesdeMochila, desequiparEspacio y sus entradas en ctx; admin sin entrenarAlMaximo; iniciarCombate sin entrenamiento/equipo; finalizarCombate y fijarUbicacionGps usan el nuevo resultado de otorgarXp (puntosLibres, mejoras) y lanzan la pantalla de subida; añadir asignarPuntoLibre.
+- js/interfaz/vista_ficha.js: 6 stats (vida, fuerza, inteligencia, resistencia, agilidad, energia) con ICONOS_ATRIBUTO actualizado en iconos.js; fuera tarjeta Equipo, import de renderEquipo y botón Entrenar; chip de puntos libres y botón para abrir la mejora; quitar chip de Entrenamiento; NOMBRES_ATRIBUTOS_ES con los 6 stats.
+- js/interfaz/vista_mapa.js: sustituir obtenerArquetipo por obtenerClase(especie.clase) en el subtítulo; quitar el bloque Equipo de la tienda y el uso de EQUIPO/cantidadObjeto para equipo.
+- js/interfaz/vista_admin.js: quitar fila/botón de entrenamiento, optgroup y catálogo de equipo; mostrar puntos libres y botón si procede.
+- js/interfaz/vista_inventario.js: quitar botón Equipar, etiqueta y bonos de equipo.
+- Borrar js/interfaz/vista_equipo.js. En css/estilo.css se pueden dejar sin uso .rejilla-equipo/.slot-equipo o retirarlos.
+
+7) PRUEBAS (pruebas/pruebas_motor.mjs, node:assert/strict)
+- Actualizar las pruebas afectadas: entrenamiento, equipo, arquetipos, defensa, energía (+3/turno), puntos de habilidad, salud +10 al subir nivel, migraciones, versión 0.18.0. Están repartidas por todo el archivo (aprox. líneas 120-960, 1580-1820, 2438-2480, 2702-2900, 2951-3165): reescríbelas, no solo retoques.
+- Añadir pruebas nuevas: esquiva con tope 0.3; energía (5 % por turno, +10 golpe básico, +5 esquivar, +20 victoria, habilidad con recuperaEnergia, tope máximo); daño físico vs especial; Resistencia única; puntos libres (2 por nivel, asignación con VALOR_PUNTO, resumen de subida); migración v3→v4 con partida vieja completa (nimbu con equipo/puntosHabilidad/entrenamiento, inventario con objetos de equipo, oro y consumibles intactos); saneo de puntosAsignados y puntosLibres; que no existen restos de equipo/entrenamiento/arquetipo.
+- npm test debe quedar 100 % en verde con las pruebas nuevas.
+
+8) BALANCE Y DOCUMENTACIÓN
+- pruebas/simulacion_balance.mjs: adaptar a 6 stats y clases; ejecutar npm run balance (semilla fija) y regenerar docs/balance.md con los nuevos números; usar el resultado para decidir si ignis es guerrero o mago.
+- Subir versión a 0.18.0 en package.json, VERSION, js/nucleo/constantes.js, README.md, docs/ y la aserción de la prueba.
+- Actualizar README.md (sección de progresión/combate sin equipo ni entrenamiento), CHANGELOG.md (nueva entrada 0.18.0), docs/modelo_datos.md (esquema v4, 6 stats, puntos libres, clase/energía por especie), overhaul.md §10 (fila con fecha, archivos tocados, resultado de pruebas y casillas §6 marcadas) y anotar en §9 las decisiones tomadas.
+- Al terminar, borrar o marcar como ejecutado este borrador solo si el usuario lo pide.
+
+ORDEN DE EJECUCIÓN (no romper importaciones)
+datos (clases.js, especies.js, borrar arquetipos.js, objetos.js, habilidades.js) → constantes → atributos/velocidad → combate → progresión → estado/guardado + migración v3→v4 → inventario/admin → interfaz/principal → pruebas → simulación/balance → documentación/versión.
+
+CRITERIOS DE ACEPTACIÓN
+- npm test en verde (159 adaptadas + nuevas) y npm run balance sin errores.
+- Una partida v3 de ejemplo con equipo en Nimbu y en el inventario carga como v4 sin errores, sin objetos de equipo y sin perder oro, consumibles, nivel ni XP (y con los puntos convertidos según §5.3).
+- No queda ninguna referencia a arquetipos, equipo, entrenamiento, puntosHabilidad, defensa ni a los archivos borrados (comprobar con grep).
+- La pantalla de subida de nivel aparece al subir de nivel y permite asignar todos los puntos libres.
+- Partidas guardadas existentes siguen funcionando; versión 0.18.0 en todos los sitios.
+
+CONSEJO FINAL: trabaja por bloques pequeños, con ediciones dirigidas (no reescribas archivos enteros si no hace falta), ejecuta npm test tras cada bloque y no vuelvas a leer documentación larga. Si algo de este prompt no cuadra con el código, prioriza el código real y anota la diferencia en overhaul.md §10.

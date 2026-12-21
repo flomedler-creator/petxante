@@ -1,0 +1,5 @@
+-- PETXANTE — seed de Supabase local.
+-- No se insertan jugadores de ejemplo: las cuentas se crean con
+-- `supabase.auth.signUp` (el registro del juego) y el primer guardado sube la
+-- partida local. Las pruebas de integración (pruebas/pruebas_nube.mjs) crean
+-- sus propios usuarios temporales y los eliminan al terminar.

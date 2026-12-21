@@ -1,0 +1,5076 @@
+{
+  "version": 2,
+  "creature": {
+    "id": "nimbu_evolution_2",
+    "name": "Nimbu — segunda evolución",
+    "element": "agua",
+    "evolution_of": "nimbu_evolution_1",
+    "original_design": true
+  },
+  "coordinate_system": {
+    "canvas": [
+      512,
+      512
+    ],
+    "anchor": [
+      256,
+      460
+    ],
+    "units": "pixels",
+    "trimmed": true,
+    "placement": "draw frame at worldAnchor minus frame.pivot; do not independently center each PNG"
+  },
+  "animation_technique": "poses clave con deformación suave y cambios escalonados; no interpolación anatómica dibujada fotograma a fotograma",
+  "animations": {
+    "companion/idle": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/companion/idle/000.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/001.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            411
+          ],
+          "offset": [
+            68,
+            49
+          ],
+          "pivot": [
+            188,
+            411
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/002.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            412
+          ],
+          "offset": [
+            68,
+            48
+          ],
+          "pivot": [
+            188,
+            412
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/003.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            412
+          ],
+          "offset": [
+            68,
+            48
+          ],
+          "pivot": [
+            188,
+            412
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/004.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            412
+          ],
+          "offset": [
+            68,
+            48
+          ],
+          "pivot": [
+            188,
+            412
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/005.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            411
+          ],
+          "offset": [
+            68,
+            49
+          ],
+          "pivot": [
+            188,
+            411
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/006.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/007.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/008.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/009.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/010.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/idle/011.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        }
+      ],
+      "next": null
+    },
+    "companion/happy": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/companion/happy/000.png",
+          "duration_ms": 100,
+          "size": [
+            386,
+            410
+          ],
+          "offset": [
+            63,
+            50
+          ],
+          "pivot": [
+            193,
+            410
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/001.png",
+          "duration_ms": 100,
+          "size": [
+            386,
+            411
+          ],
+          "offset": [
+            63,
+            49
+          ],
+          "pivot": [
+            193,
+            411
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/002.png",
+          "duration_ms": 100,
+          "size": [
+            386,
+            412
+          ],
+          "offset": [
+            63,
+            48
+          ],
+          "pivot": [
+            193,
+            412
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/003.png",
+          "duration_ms": 100,
+          "size": [
+            386,
+            412
+          ],
+          "offset": [
+            63,
+            48
+          ],
+          "pivot": [
+            193,
+            412
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/004.png",
+          "duration_ms": 100,
+          "size": [
+            386,
+            412
+          ],
+          "offset": [
+            63,
+            48
+          ],
+          "pivot": [
+            193,
+            412
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/005.png",
+          "duration_ms": 100,
+          "size": [
+            386,
+            411
+          ],
+          "offset": [
+            63,
+            49
+          ],
+          "pivot": [
+            193,
+            411
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/006.png",
+          "duration_ms": 100,
+          "size": [
+            386,
+            410
+          ],
+          "offset": [
+            63,
+            50
+          ],
+          "pivot": [
+            193,
+            410
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/007.png",
+          "duration_ms": 100,
+          "size": [
+            387,
+            410
+          ],
+          "offset": [
+            63,
+            50
+          ],
+          "pivot": [
+            193,
+            410
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/008.png",
+          "duration_ms": 100,
+          "size": [
+            387,
+            409
+          ],
+          "offset": [
+            63,
+            51
+          ],
+          "pivot": [
+            193,
+            409
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/009.png",
+          "duration_ms": 100,
+          "size": [
+            387,
+            409
+          ],
+          "offset": [
+            63,
+            51
+          ],
+          "pivot": [
+            193,
+            409
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/010.png",
+          "duration_ms": 100,
+          "size": [
+            387,
+            409
+          ],
+          "offset": [
+            63,
+            51
+          ],
+          "pivot": [
+            193,
+            409
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/companion/happy/011.png",
+          "duration_ms": 100,
+          "size": [
+            387,
+            410
+          ],
+          "offset": [
+            63,
+            50
+          ],
+          "pivot": [
+            193,
+            410
+          ],
+          "source_pose": "happy"
+        }
+      ],
+      "next": null
+    },
+    "companion/sad": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/companion/sad/000.png",
+          "duration_ms": 100,
+          "size": [
+            364,
+            410
+          ],
+          "offset": [
+            74,
+            50
+          ],
+          "pivot": [
+            182,
+            410
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/001.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            411
+          ],
+          "offset": [
+            73,
+            49
+          ],
+          "pivot": [
+            183,
+            411
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/002.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            412
+          ],
+          "offset": [
+            73,
+            48
+          ],
+          "pivot": [
+            183,
+            412
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/003.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            412
+          ],
+          "offset": [
+            73,
+            48
+          ],
+          "pivot": [
+            183,
+            412
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/004.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            412
+          ],
+          "offset": [
+            73,
+            48
+          ],
+          "pivot": [
+            183,
+            412
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/005.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            411
+          ],
+          "offset": [
+            73,
+            49
+          ],
+          "pivot": [
+            183,
+            411
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/006.png",
+          "duration_ms": 100,
+          "size": [
+            364,
+            410
+          ],
+          "offset": [
+            74,
+            50
+          ],
+          "pivot": [
+            182,
+            410
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/007.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            410
+          ],
+          "offset": [
+            74,
+            50
+          ],
+          "pivot": [
+            182,
+            410
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/008.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            409
+          ],
+          "offset": [
+            74,
+            51
+          ],
+          "pivot": [
+            182,
+            409
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/009.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            409
+          ],
+          "offset": [
+            74,
+            51
+          ],
+          "pivot": [
+            182,
+            409
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/010.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            409
+          ],
+          "offset": [
+            74,
+            51
+          ],
+          "pivot": [
+            182,
+            409
+          ],
+          "source_pose": "sad"
+        },
+        {
+          "file": "sprites/companion/sad/011.png",
+          "duration_ms": 100,
+          "size": [
+            365,
+            410
+          ],
+          "offset": [
+            74,
+            50
+          ],
+          "pivot": [
+            182,
+            410
+          ],
+          "source_pose": "sad"
+        }
+      ],
+      "next": null
+    },
+    "companion/angry": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/companion/angry/000.png",
+          "duration_ms": 100,
+          "size": [
+            369,
+            410
+          ],
+          "offset": [
+            72,
+            50
+          ],
+          "pivot": [
+            184,
+            410
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/001.png",
+          "duration_ms": 100,
+          "size": [
+            369,
+            411
+          ],
+          "offset": [
+            72,
+            49
+          ],
+          "pivot": [
+            184,
+            411
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/002.png",
+          "duration_ms": 100,
+          "size": [
+            369,
+            412
+          ],
+          "offset": [
+            72,
+            48
+          ],
+          "pivot": [
+            184,
+            412
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/003.png",
+          "duration_ms": 100,
+          "size": [
+            369,
+            412
+          ],
+          "offset": [
+            72,
+            48
+          ],
+          "pivot": [
+            184,
+            412
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/004.png",
+          "duration_ms": 100,
+          "size": [
+            369,
+            412
+          ],
+          "offset": [
+            72,
+            48
+          ],
+          "pivot": [
+            184,
+            412
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/005.png",
+          "duration_ms": 100,
+          "size": [
+            369,
+            411
+          ],
+          "offset": [
+            72,
+            49
+          ],
+          "pivot": [
+            184,
+            411
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/006.png",
+          "duration_ms": 100,
+          "size": [
+            369,
+            410
+          ],
+          "offset": [
+            72,
+            50
+          ],
+          "pivot": [
+            184,
+            410
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/007.png",
+          "duration_ms": 100,
+          "size": [
+            371,
+            410
+          ],
+          "offset": [
+            71,
+            50
+          ],
+          "pivot": [
+            185,
+            410
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/008.png",
+          "duration_ms": 100,
+          "size": [
+            371,
+            409
+          ],
+          "offset": [
+            71,
+            51
+          ],
+          "pivot": [
+            185,
+            409
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/009.png",
+          "duration_ms": 100,
+          "size": [
+            371,
+            409
+          ],
+          "offset": [
+            71,
+            51
+          ],
+          "pivot": [
+            185,
+            409
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/010.png",
+          "duration_ms": 100,
+          "size": [
+            371,
+            409
+          ],
+          "offset": [
+            71,
+            51
+          ],
+          "pivot": [
+            185,
+            409
+          ],
+          "source_pose": "angry"
+        },
+        {
+          "file": "sprites/companion/angry/011.png",
+          "duration_ms": 100,
+          "size": [
+            371,
+            410
+          ],
+          "offset": [
+            71,
+            50
+          ],
+          "pivot": [
+            185,
+            410
+          ],
+          "source_pose": "angry"
+        }
+      ],
+      "next": null
+    },
+    "companion/scared": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/companion/scared/000.png",
+          "duration_ms": 100,
+          "size": [
+            383,
+            410
+          ],
+          "offset": [
+            65,
+            50
+          ],
+          "pivot": [
+            191,
+            410
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/001.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            411
+          ],
+          "offset": [
+            64,
+            49
+          ],
+          "pivot": [
+            192,
+            411
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/002.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            412
+          ],
+          "offset": [
+            64,
+            48
+          ],
+          "pivot": [
+            192,
+            412
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/003.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            412
+          ],
+          "offset": [
+            64,
+            48
+          ],
+          "pivot": [
+            192,
+            412
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/004.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            412
+          ],
+          "offset": [
+            64,
+            48
+          ],
+          "pivot": [
+            192,
+            412
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/005.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            411
+          ],
+          "offset": [
+            64,
+            49
+          ],
+          "pivot": [
+            192,
+            411
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/006.png",
+          "duration_ms": 100,
+          "size": [
+            383,
+            410
+          ],
+          "offset": [
+            65,
+            50
+          ],
+          "pivot": [
+            191,
+            410
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/007.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            410
+          ],
+          "offset": [
+            65,
+            50
+          ],
+          "pivot": [
+            191,
+            410
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/008.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            409
+          ],
+          "offset": [
+            65,
+            51
+          ],
+          "pivot": [
+            191,
+            409
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/009.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            409
+          ],
+          "offset": [
+            65,
+            51
+          ],
+          "pivot": [
+            191,
+            409
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/010.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            409
+          ],
+          "offset": [
+            65,
+            51
+          ],
+          "pivot": [
+            191,
+            409
+          ],
+          "source_pose": "scared"
+        },
+        {
+          "file": "sprites/companion/scared/011.png",
+          "duration_ms": 100,
+          "size": [
+            384,
+            410
+          ],
+          "offset": [
+            65,
+            50
+          ],
+          "pivot": [
+            191,
+            410
+          ],
+          "source_pose": "scared"
+        }
+      ],
+      "next": null
+    },
+    "companion/hiss": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/companion/hiss/000.png",
+          "duration_ms": 90,
+          "size": [
+            371,
+            365
+          ],
+          "offset": [
+            71,
+            95
+          ],
+          "pivot": [
+            185,
+            365
+          ],
+          "source_pose": "hiss"
+        },
+        {
+          "file": "sprites/companion/hiss/001.png",
+          "duration_ms": 90,
+          "size": [
+            371,
+            367
+          ],
+          "offset": [
+            71,
+            93
+          ],
+          "pivot": [
+            185,
+            367
+          ],
+          "source_pose": "hiss"
+        },
+        {
+          "file": "sprites/companion/hiss/002.png",
+          "duration_ms": 90,
+          "size": [
+            371,
+            367
+          ],
+          "offset": [
+            71,
+            93
+          ],
+          "pivot": [
+            185,
+            367
+          ],
+          "source_pose": "hiss"
+        },
+        {
+          "file": "sprites/companion/hiss/003.png",
+          "duration_ms": 90,
+          "size": [
+            371,
+            367
+          ],
+          "offset": [
+            71,
+            93
+          ],
+          "pivot": [
+            185,
+            367
+          ],
+          "source_pose": "hiss"
+        },
+        {
+          "file": "sprites/companion/hiss/004.png",
+          "duration_ms": 90,
+          "size": [
+            371,
+            365
+          ],
+          "offset": [
+            71,
+            95
+          ],
+          "pivot": [
+            185,
+            365
+          ],
+          "source_pose": "hiss"
+        },
+        {
+          "file": "sprites/companion/hiss/005.png",
+          "duration_ms": 90,
+          "size": [
+            372,
+            364
+          ],
+          "offset": [
+            71,
+            96
+          ],
+          "pivot": [
+            185,
+            364
+          ],
+          "source_pose": "hiss"
+        },
+        {
+          "file": "sprites/companion/hiss/006.png",
+          "duration_ms": 90,
+          "size": [
+            372,
+            364
+          ],
+          "offset": [
+            71,
+            96
+          ],
+          "pivot": [
+            185,
+            364
+          ],
+          "source_pose": "hiss"
+        },
+        {
+          "file": "sprites/companion/hiss/007.png",
+          "duration_ms": 90,
+          "size": [
+            372,
+            364
+          ],
+          "offset": [
+            71,
+            96
+          ],
+          "pivot": [
+            185,
+            364
+          ],
+          "source_pose": "hiss"
+        }
+      ],
+      "next": null,
+      "one_shot_allowed": true
+    },
+    "companion/sleep": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/companion/sleep/000.png",
+          "duration_ms": 100,
+          "size": [
+            304,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/001.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            231
+          ],
+          "offset": [
+            103,
+            229
+          ],
+          "pivot": [
+            153,
+            231
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/002.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            231
+          ],
+          "offset": [
+            103,
+            229
+          ],
+          "pivot": [
+            153,
+            231
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/003.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            231
+          ],
+          "offset": [
+            103,
+            229
+          ],
+          "pivot": [
+            153,
+            231
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/004.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            231
+          ],
+          "offset": [
+            103,
+            229
+          ],
+          "pivot": [
+            153,
+            231
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/005.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            231
+          ],
+          "offset": [
+            103,
+            229
+          ],
+          "pivot": [
+            153,
+            231
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/006.png",
+          "duration_ms": 100,
+          "size": [
+            304,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/007.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/008.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/009.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/010.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/sleep/011.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        }
+      ],
+      "next": null
+    },
+    "companion/lying_idle": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/companion/lying_idle/000.png",
+          "duration_ms": 100,
+          "size": [
+            295,
+            235
+          ],
+          "offset": [
+            109,
+            225
+          ],
+          "pivot": [
+            147,
+            235
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/001.png",
+          "duration_ms": 100,
+          "size": [
+            295,
+            236
+          ],
+          "offset": [
+            109,
+            224
+          ],
+          "pivot": [
+            147,
+            236
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/002.png",
+          "duration_ms": 100,
+          "size": [
+            295,
+            236
+          ],
+          "offset": [
+            109,
+            224
+          ],
+          "pivot": [
+            147,
+            236
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/003.png",
+          "duration_ms": 100,
+          "size": [
+            295,
+            236
+          ],
+          "offset": [
+            109,
+            224
+          ],
+          "pivot": [
+            147,
+            236
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/004.png",
+          "duration_ms": 100,
+          "size": [
+            295,
+            236
+          ],
+          "offset": [
+            109,
+            224
+          ],
+          "pivot": [
+            147,
+            236
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/005.png",
+          "duration_ms": 100,
+          "size": [
+            295,
+            236
+          ],
+          "offset": [
+            109,
+            224
+          ],
+          "pivot": [
+            147,
+            236
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/006.png",
+          "duration_ms": 100,
+          "size": [
+            295,
+            235
+          ],
+          "offset": [
+            109,
+            225
+          ],
+          "pivot": [
+            147,
+            235
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/007.png",
+          "duration_ms": 100,
+          "size": [
+            297,
+            235
+          ],
+          "offset": [
+            108,
+            225
+          ],
+          "pivot": [
+            148,
+            235
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/008.png",
+          "duration_ms": 100,
+          "size": [
+            297,
+            235
+          ],
+          "offset": [
+            108,
+            225
+          ],
+          "pivot": [
+            148,
+            235
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/009.png",
+          "duration_ms": 100,
+          "size": [
+            297,
+            235
+          ],
+          "offset": [
+            108,
+            225
+          ],
+          "pivot": [
+            148,
+            235
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/010.png",
+          "duration_ms": 100,
+          "size": [
+            297,
+            235
+          ],
+          "offset": [
+            108,
+            225
+          ],
+          "pivot": [
+            148,
+            235
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lying_idle/011.png",
+          "duration_ms": 100,
+          "size": [
+            297,
+            235
+          ],
+          "offset": [
+            108,
+            225
+          ],
+          "pivot": [
+            148,
+            235
+          ],
+          "source_pose": "lying_awake"
+        }
+      ],
+      "next": null
+    },
+    "companion/lie_down": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/companion/lie_down/000.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/lie_down/001.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            411
+          ],
+          "offset": [
+            68,
+            49
+          ],
+          "pivot": [
+            188,
+            411
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/lie_down/002.png",
+          "duration_ms": 100,
+          "size": [
+            340,
+            352
+          ],
+          "offset": [
+            86,
+            108
+          ],
+          "pivot": [
+            170,
+            352
+          ],
+          "source_pose": "lower_01"
+        },
+        {
+          "file": "sprites/companion/lie_down/003.png",
+          "duration_ms": 100,
+          "size": [
+            340,
+            352
+          ],
+          "offset": [
+            86,
+            108
+          ],
+          "pivot": [
+            170,
+            352
+          ],
+          "source_pose": "lower_01"
+        },
+        {
+          "file": "sprites/companion/lie_down/004.png",
+          "duration_ms": 100,
+          "size": [
+            340,
+            352
+          ],
+          "offset": [
+            86,
+            108
+          ],
+          "pivot": [
+            170,
+            352
+          ],
+          "source_pose": "lower_01"
+        },
+        {
+          "file": "sprites/companion/lie_down/005.png",
+          "duration_ms": 100,
+          "size": [
+            368,
+            261
+          ],
+          "offset": [
+            72,
+            199
+          ],
+          "pivot": [
+            184,
+            261
+          ],
+          "source_pose": "lower_02"
+        },
+        {
+          "file": "sprites/companion/lie_down/006.png",
+          "duration_ms": 100,
+          "size": [
+            368,
+            261
+          ],
+          "offset": [
+            72,
+            199
+          ],
+          "pivot": [
+            184,
+            261
+          ],
+          "source_pose": "lower_02"
+        },
+        {
+          "file": "sprites/companion/lie_down/007.png",
+          "duration_ms": 100,
+          "size": [
+            370,
+            260
+          ],
+          "offset": [
+            71,
+            200
+          ],
+          "pivot": [
+            185,
+            260
+          ],
+          "source_pose": "lower_02"
+        },
+        {
+          "file": "sprites/companion/lie_down/008.png",
+          "duration_ms": 100,
+          "size": [
+            297,
+            235
+          ],
+          "offset": [
+            108,
+            225
+          ],
+          "pivot": [
+            148,
+            235
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lie_down/009.png",
+          "duration_ms": 100,
+          "size": [
+            297,
+            235
+          ],
+          "offset": [
+            108,
+            225
+          ],
+          "pivot": [
+            148,
+            235
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/lie_down/010.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/lie_down/011.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/lie_down/012.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        }
+      ],
+      "next": "companion/sleep"
+    },
+    "companion/get_up": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/companion/get_up/000.png",
+          "duration_ms": 100,
+          "size": [
+            304,
+            230
+          ],
+          "offset": [
+            104,
+            230
+          ],
+          "pivot": [
+            152,
+            230
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/get_up/001.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            231
+          ],
+          "offset": [
+            103,
+            229
+          ],
+          "pivot": [
+            153,
+            231
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/get_up/002.png",
+          "duration_ms": 100,
+          "size": [
+            305,
+            231
+          ],
+          "offset": [
+            103,
+            229
+          ],
+          "pivot": [
+            153,
+            231
+          ],
+          "source_pose": "lying"
+        },
+        {
+          "file": "sprites/companion/get_up/003.png",
+          "duration_ms": 100,
+          "size": [
+            295,
+            236
+          ],
+          "offset": [
+            109,
+            224
+          ],
+          "pivot": [
+            147,
+            236
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/get_up/004.png",
+          "duration_ms": 100,
+          "size": [
+            295,
+            236
+          ],
+          "offset": [
+            109,
+            224
+          ],
+          "pivot": [
+            147,
+            236
+          ],
+          "source_pose": "lying_awake"
+        },
+        {
+          "file": "sprites/companion/get_up/005.png",
+          "duration_ms": 100,
+          "size": [
+            368,
+            261
+          ],
+          "offset": [
+            72,
+            199
+          ],
+          "pivot": [
+            184,
+            261
+          ],
+          "source_pose": "lower_02"
+        },
+        {
+          "file": "sprites/companion/get_up/006.png",
+          "duration_ms": 100,
+          "size": [
+            368,
+            261
+          ],
+          "offset": [
+            72,
+            199
+          ],
+          "pivot": [
+            184,
+            261
+          ],
+          "source_pose": "lower_02"
+        },
+        {
+          "file": "sprites/companion/get_up/007.png",
+          "duration_ms": 100,
+          "size": [
+            370,
+            260
+          ],
+          "offset": [
+            71,
+            200
+          ],
+          "pivot": [
+            185,
+            260
+          ],
+          "source_pose": "lower_02"
+        },
+        {
+          "file": "sprites/companion/get_up/008.png",
+          "duration_ms": 100,
+          "size": [
+            340,
+            350
+          ],
+          "offset": [
+            87,
+            110
+          ],
+          "pivot": [
+            169,
+            350
+          ],
+          "source_pose": "lower_01"
+        },
+        {
+          "file": "sprites/companion/get_up/009.png",
+          "duration_ms": 100,
+          "size": [
+            340,
+            349
+          ],
+          "offset": [
+            87,
+            111
+          ],
+          "pivot": [
+            169,
+            349
+          ],
+          "source_pose": "lower_01"
+        },
+        {
+          "file": "sprites/companion/get_up/010.png",
+          "duration_ms": 100,
+          "size": [
+            340,
+            349
+          ],
+          "offset": [
+            87,
+            111
+          ],
+          "pivot": [
+            169,
+            349
+          ],
+          "source_pose": "lower_01"
+        },
+        {
+          "file": "sprites/companion/get_up/011.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/get_up/012.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        }
+      ],
+      "next": "companion/idle"
+    },
+    "companion/blink": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/companion/blink/000.png",
+          "duration_ms": 80,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/blink/001.png",
+          "duration_ms": 45,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/blink/002.png",
+          "duration_ms": 65,
+          "size": [
+            375,
+            410
+          ],
+          "offset": [
+            69,
+            50
+          ],
+          "pivot": [
+            187,
+            410
+          ],
+          "source_pose": "blink"
+        },
+        {
+          "file": "sprites/companion/blink/003.png",
+          "duration_ms": 65,
+          "size": [
+            375,
+            410
+          ],
+          "offset": [
+            69,
+            50
+          ],
+          "pivot": [
+            187,
+            410
+          ],
+          "source_pose": "blink"
+        },
+        {
+          "file": "sprites/companion/blink/004.png",
+          "duration_ms": 45,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/companion/blink/005.png",
+          "duration_ms": 80,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        }
+      ],
+      "next": "companion/idle"
+    },
+    "map/idle": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/map/idle/000.png",
+          "duration_ms": 120,
+          "size": [
+            311,
+            355
+          ],
+          "offset": [
+            101,
+            105
+          ],
+          "pivot": [
+            155,
+            355
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/001.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            356
+          ],
+          "offset": [
+            100,
+            104
+          ],
+          "pivot": [
+            156,
+            356
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/002.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            357
+          ],
+          "offset": [
+            100,
+            103
+          ],
+          "pivot": [
+            156,
+            357
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/003.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            357
+          ],
+          "offset": [
+            100,
+            103
+          ],
+          "pivot": [
+            156,
+            357
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/004.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            357
+          ],
+          "offset": [
+            100,
+            103
+          ],
+          "pivot": [
+            156,
+            357
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/005.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            356
+          ],
+          "offset": [
+            100,
+            104
+          ],
+          "pivot": [
+            156,
+            356
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/006.png",
+          "duration_ms": 120,
+          "size": [
+            311,
+            355
+          ],
+          "offset": [
+            101,
+            105
+          ],
+          "pivot": [
+            155,
+            355
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/007.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            355
+          ],
+          "offset": [
+            101,
+            105
+          ],
+          "pivot": [
+            155,
+            355
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/008.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            354
+          ],
+          "offset": [
+            101,
+            106
+          ],
+          "pivot": [
+            155,
+            354
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/009.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            354
+          ],
+          "offset": [
+            101,
+            106
+          ],
+          "pivot": [
+            155,
+            354
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/010.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            354
+          ],
+          "offset": [
+            101,
+            106
+          ],
+          "pivot": [
+            155,
+            354
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/idle/011.png",
+          "duration_ms": 120,
+          "size": [
+            312,
+            355
+          ],
+          "offset": [
+            101,
+            105
+          ],
+          "pivot": [
+            155,
+            355
+          ],
+          "source_pose": "map"
+        }
+      ],
+      "next": null
+    },
+    "map/walk": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/map/walk/000.png",
+          "duration_ms": 85,
+          "size": [
+            311,
+            355
+          ],
+          "offset": [
+            101,
+            105
+          ],
+          "pivot": [
+            155,
+            355
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/walk/001.png",
+          "duration_ms": 85,
+          "size": [
+            346,
+            356
+          ],
+          "offset": [
+            83,
+            104
+          ],
+          "pivot": [
+            173,
+            356
+          ],
+          "source_pose": "map_step_a"
+        },
+        {
+          "file": "sprites/map/walk/002.png",
+          "duration_ms": 85,
+          "size": [
+            312,
+            357
+          ],
+          "offset": [
+            100,
+            103
+          ],
+          "pivot": [
+            156,
+            357
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/walk/003.png",
+          "duration_ms": 85,
+          "size": [
+            337,
+            357
+          ],
+          "offset": [
+            88,
+            103
+          ],
+          "pivot": [
+            168,
+            357
+          ],
+          "source_pose": "map_step_b"
+        },
+        {
+          "file": "sprites/map/walk/004.png",
+          "duration_ms": 85,
+          "size": [
+            312,
+            357
+          ],
+          "offset": [
+            100,
+            103
+          ],
+          "pivot": [
+            156,
+            357
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/walk/005.png",
+          "duration_ms": 85,
+          "size": [
+            346,
+            356
+          ],
+          "offset": [
+            83,
+            104
+          ],
+          "pivot": [
+            173,
+            356
+          ],
+          "source_pose": "map_step_a"
+        },
+        {
+          "file": "sprites/map/walk/006.png",
+          "duration_ms": 85,
+          "size": [
+            311,
+            356
+          ],
+          "offset": [
+            101,
+            104
+          ],
+          "pivot": [
+            155,
+            356
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/walk/007.png",
+          "duration_ms": 85,
+          "size": [
+            338,
+            355
+          ],
+          "offset": [
+            88,
+            105
+          ],
+          "pivot": [
+            168,
+            355
+          ],
+          "source_pose": "map_step_b"
+        },
+        {
+          "file": "sprites/map/walk/008.png",
+          "duration_ms": 85,
+          "size": [
+            312,
+            355
+          ],
+          "offset": [
+            101,
+            105
+          ],
+          "pivot": [
+            155,
+            355
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/walk/009.png",
+          "duration_ms": 85,
+          "size": [
+            347,
+            354
+          ],
+          "offset": [
+            83,
+            106
+          ],
+          "pivot": [
+            173,
+            354
+          ],
+          "source_pose": "map_step_a"
+        },
+        {
+          "file": "sprites/map/walk/010.png",
+          "duration_ms": 85,
+          "size": [
+            312,
+            354
+          ],
+          "offset": [
+            101,
+            106
+          ],
+          "pivot": [
+            155,
+            354
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/walk/011.png",
+          "duration_ms": 85,
+          "size": [
+            338,
+            354
+          ],
+          "offset": [
+            88,
+            106
+          ],
+          "pivot": [
+            168,
+            354
+          ],
+          "source_pose": "map_step_b"
+        },
+        {
+          "file": "sprites/map/walk/012.png",
+          "duration_ms": 85,
+          "size": [
+            312,
+            355
+          ],
+          "offset": [
+            101,
+            105
+          ],
+          "pivot": [
+            155,
+            355
+          ],
+          "source_pose": "map"
+        }
+      ],
+      "next": null,
+      "playback_note": "Animate only while the world marker moves; no GPS or path logic included."
+    },
+    "map/fidget": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/map/fidget/000.png",
+          "duration_ms": 90,
+          "size": [
+            311,
+            355
+          ],
+          "offset": [
+            101,
+            105
+          ],
+          "pivot": [
+            155,
+            355
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/fidget/001.png",
+          "duration_ms": 90,
+          "size": [
+            312,
+            356
+          ],
+          "offset": [
+            100,
+            104
+          ],
+          "pivot": [
+            156,
+            356
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/fidget/002.png",
+          "duration_ms": 90,
+          "size": [
+            312,
+            357
+          ],
+          "offset": [
+            100,
+            103
+          ],
+          "pivot": [
+            156,
+            357
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/fidget/003.png",
+          "duration_ms": 90,
+          "size": [
+            346,
+            357
+          ],
+          "offset": [
+            83,
+            103
+          ],
+          "pivot": [
+            173,
+            357
+          ],
+          "source_pose": "map_step_a"
+        },
+        {
+          "file": "sprites/map/fidget/004.png",
+          "duration_ms": 90,
+          "size": [
+            346,
+            357
+          ],
+          "offset": [
+            83,
+            103
+          ],
+          "pivot": [
+            173,
+            357
+          ],
+          "source_pose": "map_step_a"
+        },
+        {
+          "file": "sprites/map/fidget/005.png",
+          "duration_ms": 90,
+          "size": [
+            346,
+            356
+          ],
+          "offset": [
+            83,
+            104
+          ],
+          "pivot": [
+            173,
+            356
+          ],
+          "source_pose": "map_step_a"
+        },
+        {
+          "file": "sprites/map/fidget/006.png",
+          "duration_ms": 90,
+          "size": [
+            346,
+            355
+          ],
+          "offset": [
+            83,
+            105
+          ],
+          "pivot": [
+            173,
+            355
+          ],
+          "source_pose": "map_step_a"
+        },
+        {
+          "file": "sprites/map/fidget/007.png",
+          "duration_ms": 90,
+          "size": [
+            347,
+            355
+          ],
+          "offset": [
+            83,
+            105
+          ],
+          "pivot": [
+            173,
+            355
+          ],
+          "source_pose": "map_step_a"
+        },
+        {
+          "file": "sprites/map/fidget/008.png",
+          "duration_ms": 90,
+          "size": [
+            312,
+            354
+          ],
+          "offset": [
+            101,
+            106
+          ],
+          "pivot": [
+            155,
+            354
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/fidget/009.png",
+          "duration_ms": 90,
+          "size": [
+            312,
+            354
+          ],
+          "offset": [
+            101,
+            106
+          ],
+          "pivot": [
+            155,
+            354
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/fidget/010.png",
+          "duration_ms": 90,
+          "size": [
+            312,
+            354
+          ],
+          "offset": [
+            101,
+            106
+          ],
+          "pivot": [
+            155,
+            354
+          ],
+          "source_pose": "map"
+        },
+        {
+          "file": "sprites/map/fidget/011.png",
+          "duration_ms": 90,
+          "size": [
+            312,
+            355
+          ],
+          "offset": [
+            101,
+            105
+          ],
+          "pivot": [
+            155,
+            355
+          ],
+          "source_pose": "map"
+        }
+      ],
+      "next": "map/idle"
+    },
+    "battle/front/idle": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/battle/front/idle/000.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/001.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            411
+          ],
+          "offset": [
+            68,
+            49
+          ],
+          "pivot": [
+            188,
+            411
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/002.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            412
+          ],
+          "offset": [
+            68,
+            48
+          ],
+          "pivot": [
+            188,
+            412
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/003.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            412
+          ],
+          "offset": [
+            68,
+            48
+          ],
+          "pivot": [
+            188,
+            412
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/004.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            412
+          ],
+          "offset": [
+            68,
+            48
+          ],
+          "pivot": [
+            188,
+            412
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/005.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            411
+          ],
+          "offset": [
+            68,
+            49
+          ],
+          "pivot": [
+            188,
+            411
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/006.png",
+          "duration_ms": 100,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/007.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/008.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/009.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/010.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/idle/011.png",
+          "duration_ms": 100,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        }
+      ],
+      "next": null
+    },
+    "battle/front/attack": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/front/attack/000.png",
+          "duration_ms": 90,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/attack/001.png",
+          "duration_ms": 90,
+          "size": [
+            376,
+            411
+          ],
+          "offset": [
+            68,
+            49
+          ],
+          "pivot": [
+            188,
+            411
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/attack/002.png",
+          "duration_ms": 90,
+          "size": [
+            404,
+            377
+          ],
+          "offset": [
+            55,
+            83
+          ],
+          "pivot": [
+            201,
+            377
+          ],
+          "source_pose": "attack"
+        },
+        {
+          "file": "sprites/battle/front/attack/003.png",
+          "duration_ms": 90,
+          "size": [
+            404,
+            377
+          ],
+          "offset": [
+            56,
+            83
+          ],
+          "pivot": [
+            200,
+            377
+          ],
+          "source_pose": "attack"
+        },
+        {
+          "file": "sprites/battle/front/attack/004.png",
+          "duration_ms": 90,
+          "size": [
+            404,
+            376
+          ],
+          "offset": [
+            56,
+            84
+          ],
+          "pivot": [
+            200,
+            376
+          ],
+          "source_pose": "attack"
+        },
+        {
+          "file": "sprites/battle/front/attack/005.png",
+          "duration_ms": 90,
+          "size": [
+            404,
+            375
+          ],
+          "offset": [
+            56,
+            85
+          ],
+          "pivot": [
+            200,
+            375
+          ],
+          "source_pose": "attack"
+        },
+        {
+          "file": "sprites/battle/front/attack/006.png",
+          "duration_ms": 90,
+          "size": [
+            406,
+            375
+          ],
+          "offset": [
+            54,
+            85
+          ],
+          "pivot": [
+            202,
+            375
+          ],
+          "source_pose": "attack"
+        },
+        {
+          "file": "sprites/battle/front/attack/007.png",
+          "duration_ms": 90,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/attack/008.png",
+          "duration_ms": 90,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/attack/009.png",
+          "duration_ms": 90,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        }
+      ],
+      "next": "battle/front/idle"
+    },
+    "battle/front/guard": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/front/guard/000.png",
+          "duration_ms": 90,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/guard/001.png",
+          "duration_ms": 90,
+          "size": [
+            376,
+            411
+          ],
+          "offset": [
+            68,
+            49
+          ],
+          "pivot": [
+            188,
+            411
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/guard/002.png",
+          "duration_ms": 90,
+          "size": [
+            389,
+            412
+          ],
+          "offset": [
+            61,
+            48
+          ],
+          "pivot": [
+            195,
+            412
+          ],
+          "source_pose": "guard"
+        },
+        {
+          "file": "sprites/battle/front/guard/003.png",
+          "duration_ms": 90,
+          "size": [
+            389,
+            412
+          ],
+          "offset": [
+            61,
+            48
+          ],
+          "pivot": [
+            195,
+            412
+          ],
+          "source_pose": "guard"
+        },
+        {
+          "file": "sprites/battle/front/guard/004.png",
+          "duration_ms": 90,
+          "size": [
+            389,
+            411
+          ],
+          "offset": [
+            61,
+            49
+          ],
+          "pivot": [
+            195,
+            411
+          ],
+          "source_pose": "guard"
+        },
+        {
+          "file": "sprites/battle/front/guard/005.png",
+          "duration_ms": 90,
+          "size": [
+            388,
+            410
+          ],
+          "offset": [
+            62,
+            50
+          ],
+          "pivot": [
+            194,
+            410
+          ],
+          "source_pose": "guard"
+        },
+        {
+          "file": "sprites/battle/front/guard/006.png",
+          "duration_ms": 90,
+          "size": [
+            389,
+            410
+          ],
+          "offset": [
+            62,
+            50
+          ],
+          "pivot": [
+            194,
+            410
+          ],
+          "source_pose": "guard"
+        },
+        {
+          "file": "sprites/battle/front/guard/007.png",
+          "duration_ms": 90,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/guard/008.png",
+          "duration_ms": 90,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/guard/009.png",
+          "duration_ms": 90,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        }
+      ],
+      "next": "battle/front/idle",
+      "hold_frames": [
+        2,
+        6
+      ],
+      "playback_note": "Play 0–1 on entry, repeat 2–6 while guarding, play 7–9 on release."
+    },
+    "battle/front/hurt": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/front/hurt/000.png",
+          "duration_ms": 90,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/hurt/001.png",
+          "duration_ms": 90,
+          "size": [
+            376,
+            411
+          ],
+          "offset": [
+            68,
+            49
+          ],
+          "pivot": [
+            188,
+            411
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/hurt/002.png",
+          "duration_ms": 90,
+          "size": [
+            391,
+            412
+          ],
+          "offset": [
+            60,
+            48
+          ],
+          "pivot": [
+            196,
+            412
+          ],
+          "source_pose": "hurt"
+        },
+        {
+          "file": "sprites/battle/front/hurt/003.png",
+          "duration_ms": 90,
+          "size": [
+            391,
+            412
+          ],
+          "offset": [
+            60,
+            48
+          ],
+          "pivot": [
+            196,
+            412
+          ],
+          "source_pose": "hurt"
+        },
+        {
+          "file": "sprites/battle/front/hurt/004.png",
+          "duration_ms": 90,
+          "size": [
+            391,
+            411
+          ],
+          "offset": [
+            60,
+            49
+          ],
+          "pivot": [
+            196,
+            411
+          ],
+          "source_pose": "hurt"
+        },
+        {
+          "file": "sprites/battle/front/hurt/005.png",
+          "duration_ms": 90,
+          "size": [
+            390,
+            410
+          ],
+          "offset": [
+            61,
+            50
+          ],
+          "pivot": [
+            195,
+            410
+          ],
+          "source_pose": "hurt"
+        },
+        {
+          "file": "sprites/battle/front/hurt/006.png",
+          "duration_ms": 90,
+          "size": [
+            391,
+            410
+          ],
+          "offset": [
+            61,
+            50
+          ],
+          "pivot": [
+            195,
+            410
+          ],
+          "source_pose": "hurt"
+        },
+        {
+          "file": "sprites/battle/front/hurt/007.png",
+          "duration_ms": 90,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/hurt/008.png",
+          "duration_ms": 90,
+          "size": [
+            378,
+            409
+          ],
+          "offset": [
+            67,
+            51
+          ],
+          "pivot": [
+            189,
+            409
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/hurt/009.png",
+          "duration_ms": 90,
+          "size": [
+            378,
+            410
+          ],
+          "offset": [
+            67,
+            50
+          ],
+          "pivot": [
+            189,
+            410
+          ],
+          "source_pose": "neutral"
+        }
+      ],
+      "next": "battle/front/idle"
+    },
+    "battle/front/faint": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/front/faint/000.png",
+          "duration_ms": 110,
+          "size": [
+            376,
+            410
+          ],
+          "offset": [
+            68,
+            50
+          ],
+          "pivot": [
+            188,
+            410
+          ],
+          "source_pose": "neutral"
+        },
+        {
+          "file": "sprites/battle/front/faint/001.png",
+          "duration_ms": 110,
+          "size": [
+            391,
+            410
+          ],
+          "offset": [
+            60,
+            50
+          ],
+          "pivot": [
+            196,
+            410
+          ],
+          "source_pose": "hurt"
+        },
+        {
+          "file": "sprites/battle/front/faint/002.png",
+          "duration_ms": 110,
+          "size": [
+            404,
+            190
+          ],
+          "offset": [
+            54,
+            270
+          ],
+          "pivot": [
+            202,
+            190
+          ],
+          "source_pose": "faint"
+        },
+        {
+          "file": "sprites/battle/front/faint/003.png",
+          "duration_ms": 110,
+          "size": [
+            404,
+            190
+          ],
+          "offset": [
+            54,
+            270
+          ],
+          "pivot": [
+            202,
+            190
+          ],
+          "source_pose": "faint"
+        },
+        {
+          "file": "sprites/battle/front/faint/004.png",
+          "duration_ms": 110,
+          "size": [
+            404,
+            190
+          ],
+          "offset": [
+            54,
+            270
+          ],
+          "pivot": [
+            202,
+            190
+          ],
+          "source_pose": "faint"
+        },
+        {
+          "file": "sprites/battle/front/faint/005.png",
+          "duration_ms": 110,
+          "size": [
+            406,
+            190
+          ],
+          "offset": [
+            53,
+            270
+          ],
+          "pivot": [
+            203,
+            190
+          ],
+          "source_pose": "faint"
+        },
+        {
+          "file": "sprites/battle/front/faint/006.png",
+          "duration_ms": 110,
+          "size": [
+            406,
+            190
+          ],
+          "offset": [
+            53,
+            270
+          ],
+          "pivot": [
+            203,
+            190
+          ],
+          "source_pose": "faint"
+        },
+        {
+          "file": "sprites/battle/front/faint/007.png",
+          "duration_ms": 110,
+          "size": [
+            406,
+            190
+          ],
+          "offset": [
+            53,
+            270
+          ],
+          "pivot": [
+            203,
+            190
+          ],
+          "source_pose": "faint"
+        },
+        {
+          "file": "sprites/battle/front/faint/008.png",
+          "duration_ms": 110,
+          "size": [
+            406,
+            190
+          ],
+          "offset": [
+            53,
+            270
+          ],
+          "pivot": [
+            203,
+            190
+          ],
+          "source_pose": "faint"
+        }
+      ],
+      "next": null,
+      "hold_last_frame": true
+    },
+    "battle/front/victory": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/front/victory/000.png",
+          "duration_ms": 90,
+          "size": [
+            386,
+            410
+          ],
+          "offset": [
+            63,
+            50
+          ],
+          "pivot": [
+            193,
+            410
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/001.png",
+          "duration_ms": 90,
+          "size": [
+            386,
+            411
+          ],
+          "offset": [
+            63,
+            49
+          ],
+          "pivot": [
+            193,
+            411
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/002.png",
+          "duration_ms": 90,
+          "size": [
+            386,
+            412
+          ],
+          "offset": [
+            63,
+            48
+          ],
+          "pivot": [
+            193,
+            412
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/003.png",
+          "duration_ms": 90,
+          "size": [
+            386,
+            412
+          ],
+          "offset": [
+            63,
+            48
+          ],
+          "pivot": [
+            193,
+            412
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/004.png",
+          "duration_ms": 90,
+          "size": [
+            386,
+            412
+          ],
+          "offset": [
+            63,
+            48
+          ],
+          "pivot": [
+            193,
+            412
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/005.png",
+          "duration_ms": 90,
+          "size": [
+            386,
+            411
+          ],
+          "offset": [
+            63,
+            49
+          ],
+          "pivot": [
+            193,
+            411
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/006.png",
+          "duration_ms": 90,
+          "size": [
+            386,
+            410
+          ],
+          "offset": [
+            63,
+            50
+          ],
+          "pivot": [
+            193,
+            410
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/007.png",
+          "duration_ms": 90,
+          "size": [
+            387,
+            410
+          ],
+          "offset": [
+            63,
+            50
+          ],
+          "pivot": [
+            193,
+            410
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/008.png",
+          "duration_ms": 90,
+          "size": [
+            387,
+            409
+          ],
+          "offset": [
+            63,
+            51
+          ],
+          "pivot": [
+            193,
+            409
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/009.png",
+          "duration_ms": 90,
+          "size": [
+            387,
+            409
+          ],
+          "offset": [
+            63,
+            51
+          ],
+          "pivot": [
+            193,
+            409
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/010.png",
+          "duration_ms": 90,
+          "size": [
+            387,
+            409
+          ],
+          "offset": [
+            63,
+            51
+          ],
+          "pivot": [
+            193,
+            409
+          ],
+          "source_pose": "happy"
+        },
+        {
+          "file": "sprites/battle/front/victory/011.png",
+          "duration_ms": 90,
+          "size": [
+            387,
+            410
+          ],
+          "offset": [
+            63,
+            50
+          ],
+          "pivot": [
+            193,
+            410
+          ],
+          "source_pose": "happy"
+        }
+      ],
+      "next": "battle/front/idle"
+    },
+    "battle/back/idle": {
+      "loop": true,
+      "frames": [
+        {
+          "file": "sprites/battle/back/idle/000.png",
+          "duration_ms": 100,
+          "size": [
+            350,
+            410
+          ],
+          "offset": [
+            81,
+            50
+          ],
+          "pivot": [
+            175,
+            410
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/001.png",
+          "duration_ms": 100,
+          "size": [
+            350,
+            411
+          ],
+          "offset": [
+            81,
+            49
+          ],
+          "pivot": [
+            175,
+            411
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/002.png",
+          "duration_ms": 100,
+          "size": [
+            350,
+            412
+          ],
+          "offset": [
+            81,
+            48
+          ],
+          "pivot": [
+            175,
+            412
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/003.png",
+          "duration_ms": 100,
+          "size": [
+            350,
+            412
+          ],
+          "offset": [
+            81,
+            48
+          ],
+          "pivot": [
+            175,
+            412
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/004.png",
+          "duration_ms": 100,
+          "size": [
+            350,
+            412
+          ],
+          "offset": [
+            81,
+            48
+          ],
+          "pivot": [
+            175,
+            412
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/005.png",
+          "duration_ms": 100,
+          "size": [
+            350,
+            411
+          ],
+          "offset": [
+            81,
+            49
+          ],
+          "pivot": [
+            175,
+            411
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/006.png",
+          "duration_ms": 100,
+          "size": [
+            350,
+            410
+          ],
+          "offset": [
+            81,
+            50
+          ],
+          "pivot": [
+            175,
+            410
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/007.png",
+          "duration_ms": 100,
+          "size": [
+            352,
+            410
+          ],
+          "offset": [
+            80,
+            50
+          ],
+          "pivot": [
+            176,
+            410
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/008.png",
+          "duration_ms": 100,
+          "size": [
+            352,
+            409
+          ],
+          "offset": [
+            80,
+            51
+          ],
+          "pivot": [
+            176,
+            409
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/009.png",
+          "duration_ms": 100,
+          "size": [
+            352,
+            409
+          ],
+          "offset": [
+            80,
+            51
+          ],
+          "pivot": [
+            176,
+            409
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/010.png",
+          "duration_ms": 100,
+          "size": [
+            352,
+            409
+          ],
+          "offset": [
+            80,
+            51
+          ],
+          "pivot": [
+            176,
+            409
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/idle/011.png",
+          "duration_ms": 100,
+          "size": [
+            352,
+            410
+          ],
+          "offset": [
+            80,
+            50
+          ],
+          "pivot": [
+            176,
+            410
+          ],
+          "source_pose": "back"
+        }
+      ],
+      "next": null
+    },
+    "battle/back/attack": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/back/attack/000.png",
+          "duration_ms": 90,
+          "size": [
+            350,
+            410
+          ],
+          "offset": [
+            81,
+            50
+          ],
+          "pivot": [
+            175,
+            410
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/attack/001.png",
+          "duration_ms": 90,
+          "size": [
+            350,
+            411
+          ],
+          "offset": [
+            81,
+            49
+          ],
+          "pivot": [
+            175,
+            411
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/attack/002.png",
+          "duration_ms": 90,
+          "size": [
+            379,
+            412
+          ],
+          "offset": [
+            66,
+            48
+          ],
+          "pivot": [
+            190,
+            412
+          ],
+          "source_pose": "back_attack"
+        },
+        {
+          "file": "sprites/battle/back/attack/003.png",
+          "duration_ms": 90,
+          "size": [
+            379,
+            412
+          ],
+          "offset": [
+            66,
+            48
+          ],
+          "pivot": [
+            190,
+            412
+          ],
+          "source_pose": "back_attack"
+        },
+        {
+          "file": "sprites/battle/back/attack/004.png",
+          "duration_ms": 90,
+          "size": [
+            379,
+            411
+          ],
+          "offset": [
+            66,
+            49
+          ],
+          "pivot": [
+            190,
+            411
+          ],
+          "source_pose": "back_attack"
+        },
+        {
+          "file": "sprites/battle/back/attack/005.png",
+          "duration_ms": 90,
+          "size": [
+            380,
+            410
+          ],
+          "offset": [
+            65,
+            50
+          ],
+          "pivot": [
+            191,
+            410
+          ],
+          "source_pose": "back_attack"
+        },
+        {
+          "file": "sprites/battle/back/attack/006.png",
+          "duration_ms": 90,
+          "size": [
+            381,
+            410
+          ],
+          "offset": [
+            65,
+            50
+          ],
+          "pivot": [
+            191,
+            410
+          ],
+          "source_pose": "back_attack"
+        },
+        {
+          "file": "sprites/battle/back/attack/007.png",
+          "duration_ms": 90,
+          "size": [
+            352,
+            409
+          ],
+          "offset": [
+            80,
+            51
+          ],
+          "pivot": [
+            176,
+            409
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/attack/008.png",
+          "duration_ms": 90,
+          "size": [
+            352,
+            409
+          ],
+          "offset": [
+            80,
+            51
+          ],
+          "pivot": [
+            176,
+            409
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/attack/009.png",
+          "duration_ms": 90,
+          "size": [
+            352,
+            410
+          ],
+          "offset": [
+            80,
+            50
+          ],
+          "pivot": [
+            176,
+            410
+          ],
+          "source_pose": "back"
+        }
+      ],
+      "next": "battle/back/idle"
+    },
+    "battle/back/guard": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/back/guard/000.png",
+          "duration_ms": 90,
+          "size": [
+            350,
+            410
+          ],
+          "offset": [
+            81,
+            50
+          ],
+          "pivot": [
+            175,
+            410
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/guard/001.png",
+          "duration_ms": 90,
+          "size": [
+            350,
+            411
+          ],
+          "offset": [
+            81,
+            49
+          ],
+          "pivot": [
+            175,
+            411
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/guard/002.png",
+          "duration_ms": 90,
+          "size": [
+            394,
+            412
+          ],
+          "offset": [
+            59,
+            48
+          ],
+          "pivot": [
+            197,
+            412
+          ],
+          "source_pose": "back_guard"
+        },
+        {
+          "file": "sprites/battle/back/guard/003.png",
+          "duration_ms": 90,
+          "size": [
+            394,
+            412
+          ],
+          "offset": [
+            59,
+            48
+          ],
+          "pivot": [
+            197,
+            412
+          ],
+          "source_pose": "back_guard"
+        },
+        {
+          "file": "sprites/battle/back/guard/004.png",
+          "duration_ms": 90,
+          "size": [
+            394,
+            411
+          ],
+          "offset": [
+            59,
+            49
+          ],
+          "pivot": [
+            197,
+            411
+          ],
+          "source_pose": "back_guard"
+        },
+        {
+          "file": "sprites/battle/back/guard/005.png",
+          "duration_ms": 90,
+          "size": [
+            394,
+            410
+          ],
+          "offset": [
+            59,
+            50
+          ],
+          "pivot": [
+            197,
+            410
+          ],
+          "source_pose": "back_guard"
+        },
+        {
+          "file": "sprites/battle/back/guard/006.png",
+          "duration_ms": 90,
+          "size": [
+            396,
+            410
+          ],
+          "offset": [
+            58,
+            50
+          ],
+          "pivot": [
+            198,
+            410
+          ],
+          "source_pose": "back_guard"
+        },
+        {
+          "file": "sprites/battle/back/guard/007.png",
+          "duration_ms": 90,
+          "size": [
+            352,
+            409
+          ],
+          "offset": [
+            80,
+            51
+          ],
+          "pivot": [
+            176,
+            409
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/guard/008.png",
+          "duration_ms": 90,
+          "size": [
+            352,
+            409
+          ],
+          "offset": [
+            80,
+            51
+          ],
+          "pivot": [
+            176,
+            409
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/guard/009.png",
+          "duration_ms": 90,
+          "size": [
+            352,
+            410
+          ],
+          "offset": [
+            80,
+            50
+          ],
+          "pivot": [
+            176,
+            410
+          ],
+          "source_pose": "back"
+        }
+      ],
+      "next": "battle/back/idle",
+      "hold_frames": [
+        2,
+        6
+      ],
+      "playback_note": "Play 0–1 on entry, repeat 2–6 while guarding, play 7–9 on release."
+    },
+    "battle/back/hurt": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/back/hurt/000.png",
+          "duration_ms": 90,
+          "size": [
+            350,
+            410
+          ],
+          "offset": [
+            81,
+            50
+          ],
+          "pivot": [
+            175,
+            410
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/hurt/001.png",
+          "duration_ms": 90,
+          "size": [
+            350,
+            411
+          ],
+          "offset": [
+            81,
+            49
+          ],
+          "pivot": [
+            175,
+            411
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/hurt/002.png",
+          "duration_ms": 90,
+          "size": [
+            368,
+            412
+          ],
+          "offset": [
+            72,
+            48
+          ],
+          "pivot": [
+            184,
+            412
+          ],
+          "source_pose": "back_hurt"
+        },
+        {
+          "file": "sprites/battle/back/hurt/003.png",
+          "duration_ms": 90,
+          "size": [
+            368,
+            412
+          ],
+          "offset": [
+            72,
+            48
+          ],
+          "pivot": [
+            184,
+            412
+          ],
+          "source_pose": "back_hurt"
+        },
+        {
+          "file": "sprites/battle/back/hurt/004.png",
+          "duration_ms": 90,
+          "size": [
+            368,
+            411
+          ],
+          "offset": [
+            72,
+            49
+          ],
+          "pivot": [
+            184,
+            411
+          ],
+          "source_pose": "back_hurt"
+        },
+        {
+          "file": "sprites/battle/back/hurt/005.png",
+          "duration_ms": 90,
+          "size": [
+            368,
+            410
+          ],
+          "offset": [
+            72,
+            50
+          ],
+          "pivot": [
+            184,
+            410
+          ],
+          "source_pose": "back_hurt"
+        },
+        {
+          "file": "sprites/battle/back/hurt/006.png",
+          "duration_ms": 90,
+          "size": [
+            370,
+            410
+          ],
+          "offset": [
+            71,
+            50
+          ],
+          "pivot": [
+            185,
+            410
+          ],
+          "source_pose": "back_hurt"
+        },
+        {
+          "file": "sprites/battle/back/hurt/007.png",
+          "duration_ms": 90,
+          "size": [
+            352,
+            409
+          ],
+          "offset": [
+            80,
+            51
+          ],
+          "pivot": [
+            176,
+            409
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/hurt/008.png",
+          "duration_ms": 90,
+          "size": [
+            352,
+            409
+          ],
+          "offset": [
+            80,
+            51
+          ],
+          "pivot": [
+            176,
+            409
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/hurt/009.png",
+          "duration_ms": 90,
+          "size": [
+            352,
+            410
+          ],
+          "offset": [
+            80,
+            50
+          ],
+          "pivot": [
+            176,
+            410
+          ],
+          "source_pose": "back"
+        }
+      ],
+      "next": "battle/back/idle"
+    },
+    "battle/back/faint": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/back/faint/000.png",
+          "duration_ms": 110,
+          "size": [
+            350,
+            410
+          ],
+          "offset": [
+            81,
+            50
+          ],
+          "pivot": [
+            175,
+            410
+          ],
+          "source_pose": "back"
+        },
+        {
+          "file": "sprites/battle/back/faint/001.png",
+          "duration_ms": 110,
+          "size": [
+            368,
+            410
+          ],
+          "offset": [
+            72,
+            50
+          ],
+          "pivot": [
+            184,
+            410
+          ],
+          "source_pose": "back_hurt"
+        },
+        {
+          "file": "sprites/battle/back/faint/002.png",
+          "duration_ms": 110,
+          "size": [
+            300,
+            245
+          ],
+          "offset": [
+            106,
+            215
+          ],
+          "pivot": [
+            150,
+            245
+          ],
+          "source_pose": "back_faint"
+        },
+        {
+          "file": "sprites/battle/back/faint/003.png",
+          "duration_ms": 110,
+          "size": [
+            300,
+            245
+          ],
+          "offset": [
+            106,
+            215
+          ],
+          "pivot": [
+            150,
+            245
+          ],
+          "source_pose": "back_faint"
+        },
+        {
+          "file": "sprites/battle/back/faint/004.png",
+          "duration_ms": 110,
+          "size": [
+            300,
+            245
+          ],
+          "offset": [
+            106,
+            215
+          ],
+          "pivot": [
+            150,
+            245
+          ],
+          "source_pose": "back_faint"
+        },
+        {
+          "file": "sprites/battle/back/faint/005.png",
+          "duration_ms": 110,
+          "size": [
+            302,
+            245
+          ],
+          "offset": [
+            105,
+            215
+          ],
+          "pivot": [
+            151,
+            245
+          ],
+          "source_pose": "back_faint"
+        },
+        {
+          "file": "sprites/battle/back/faint/006.png",
+          "duration_ms": 110,
+          "size": [
+            302,
+            245
+          ],
+          "offset": [
+            105,
+            215
+          ],
+          "pivot": [
+            151,
+            245
+          ],
+          "source_pose": "back_faint"
+        },
+        {
+          "file": "sprites/battle/back/faint/007.png",
+          "duration_ms": 110,
+          "size": [
+            302,
+            245
+          ],
+          "offset": [
+            105,
+            215
+          ],
+          "pivot": [
+            151,
+            245
+          ],
+          "source_pose": "back_faint"
+        },
+        {
+          "file": "sprites/battle/back/faint/008.png",
+          "duration_ms": 110,
+          "size": [
+            302,
+            245
+          ],
+          "offset": [
+            105,
+            215
+          ],
+          "pivot": [
+            151,
+            245
+          ],
+          "source_pose": "back_faint"
+        }
+      ],
+      "next": null,
+      "hold_last_frame": true
+    },
+    "battle/back/victory": {
+      "loop": false,
+      "frames": [
+        {
+          "file": "sprites/battle/back/victory/000.png",
+          "duration_ms": 90,
+          "size": [
+            360,
+            410
+          ],
+          "offset": [
+            76,
+            50
+          ],
+          "pivot": [
+            180,
+            410
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/001.png",
+          "duration_ms": 90,
+          "size": [
+            360,
+            411
+          ],
+          "offset": [
+            76,
+            49
+          ],
+          "pivot": [
+            180,
+            411
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/002.png",
+          "duration_ms": 90,
+          "size": [
+            360,
+            412
+          ],
+          "offset": [
+            76,
+            48
+          ],
+          "pivot": [
+            180,
+            412
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/003.png",
+          "duration_ms": 90,
+          "size": [
+            360,
+            412
+          ],
+          "offset": [
+            76,
+            48
+          ],
+          "pivot": [
+            180,
+            412
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/004.png",
+          "duration_ms": 90,
+          "size": [
+            360,
+            412
+          ],
+          "offset": [
+            76,
+            48
+          ],
+          "pivot": [
+            180,
+            412
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/005.png",
+          "duration_ms": 90,
+          "size": [
+            360,
+            411
+          ],
+          "offset": [
+            76,
+            49
+          ],
+          "pivot": [
+            180,
+            411
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/006.png",
+          "duration_ms": 90,
+          "size": [
+            360,
+            410
+          ],
+          "offset": [
+            76,
+            50
+          ],
+          "pivot": [
+            180,
+            410
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/007.png",
+          "duration_ms": 90,
+          "size": [
+            362,
+            410
+          ],
+          "offset": [
+            75,
+            50
+          ],
+          "pivot": [
+            181,
+            410
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/008.png",
+          "duration_ms": 90,
+          "size": [
+            362,
+            409
+          ],
+          "offset": [
+            75,
+            51
+          ],
+          "pivot": [
+            181,
+            409
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/009.png",
+          "duration_ms": 90,
+          "size": [
+            362,
+            409
+          ],
+          "offset": [
+            75,
+            51
+          ],
+          "pivot": [
+            181,
+            409
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/010.png",
+          "duration_ms": 90,
+          "size": [
+            362,
+            409
+          ],
+          "offset": [
+            75,
+            51
+          ],
+          "pivot": [
+            181,
+            409
+          ],
+          "source_pose": "back_victory"
+        },
+        {
+          "file": "sprites/battle/back/victory/011.png",
+          "duration_ms": 90,
+          "size": [
+            362,
+            410
+          ],
+          "offset": [
+            75,
+            50
+          ],
+          "pivot": [
+            181,
+            410
+          ],
+          "source_pose": "back_victory"
+        }
+      ],
+      "next": "battle/back/idle"
+    }
+  },
+  "fangs": "Dos colmillos superiores discretos, visibles solo con la boca abierta; ocultos con la boca cerrada."
+}

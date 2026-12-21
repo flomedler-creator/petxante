@@ -1,0 +1,13 @@
+{
+  "name": "petxante",
+  "version": "0.17.0",
+  "private": true,
+  "type": "module",
+  "description": "PETXANTE — RPG de criaturas basado en el mundo real y GPS. Ambientado en Vilamarxant.",
+  "scripts": {
+    "start": "python servidor.py",
+    "test": "node pruebas/pruebas_motor.mjs",
+    "test:nube": "node pruebas/pruebas_nube.mjs",
+    "balance": "node pruebas/simulacion_balance.mjs"
+  }
+}

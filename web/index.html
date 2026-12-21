@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffb3d1" />
+  <meta name="description" content="PETXANTE — RPG de criaturas basado en el mundo real y GPS, ambientado en Vilamarxant." />
+  <title>PETXANTE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="css/estilo.css" />
+</head>
+<body class="sin-sesion">
+  <!-- CARGA INICIAL (mientras se valida la sesión guardada) -->
+  <div id="pantalla-carga" class="pantalla-carga" role="status" aria-live="polite">
+    <div class="carga-logo" aria-hidden="true">💠</div>
+    <p class="carga-texto">Preparando tu aventura…</p>
+  </div>
+
+  <!-- ACCESO (login / crear cuenta) Y BIENVENIDA -->
+  <div id="login-raiz"></div>
+  <div id="bienvenida-raiz"></div>
+
+  <header id="cabecera">
+    <div class="marca">
+      <span class="marca-orbe" aria-hidden="true">💠</span>
+      <div class="marca-texto">
+        <span class="marca-nombre">PETXANTE</span>
+        <span id="cabecera-version" class="marca-version"></span>
+      </div>
+    </div>
+    <div class="cabecera-datos">
+      <span id="cabecera-nivel" class="pill pill-nivel" title="Nimbu"></span>
+      <span id="cabecera-oro" class="pill pill-oro" title="Oro"></span>
+      <span id="cabecera-fecha" class="pill pill-fecha" title="Día del mundo"></span>
+      <button id="cabecera-salir" class="pill pill-salir" type="button" title="Cerrar sesión">
+        <span class="salir-icono" aria-hidden="true">🚪</span>
+        <span class="salir-largo">Cerrar sesión</span>
+        <span class="salir-corto">Salir</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- MAPA -->
+    <section id="panel-mapa" class="panel activa">
+      <div class="mapa-marco">
+        <div id="mapa" aria-label="Mapa de Vilamarxant"></div>
+        <div class="mapa-hud">
+          <span class="hud-chip">📍 Vilamarxant</span>
+          <span id="gps-estado" class="hud-chip hud-gps"></span>
+        </div>
+        <div class="mapa-controles">
+          <button id="boton-gps" class="boton-mapa boton-mapa-gps">🎯 Mi ubicación</button>
+          <button id="boton-zona" class="boton-mapa">🔄 Nueva zona</button>
+        </div>
+        <div id="mapa-ficha" class="mapa-ficha oculto"></div>
+      </div>
+      <div id="lista-encuentros" class="lista-encuentros"></div>
+    </section>
+
+    <!-- FICHA DE BRUMEL -->
+    <section id="panel-ficha" class="panel"></section>
+
+    <!-- MOCHILA -->
+    <section id="panel-inventario" class="panel"></section>
+
+    <!-- AJUSTES -->
+    <section id="panel-ajustes" class="panel"></section>
+
+    <!-- ADMIN (pruebas) -->
+    <section id="panel-admin" class="panel"></section>
+  </main>
+
+  <nav id="navegacion" aria-label="Secciones">
+    <button data-panel="mapa" class="activa"><span class="nav-icono">🗺️</span><span class="nav-texto">Mapa</span></button>
+    <button data-panel="ficha"><span class="nav-icono">💠</span><span class="nav-texto">Nimbu</span></button>
+    <button data-panel="inventario"><span class="nav-icono">🎒</span><span class="nav-texto">Mochila</span></button>
+    <button data-panel="ajustes"><span class="nav-icono">⚙️</span><span class="nav-texto">Ajustes</span></button>
+    <button data-panel="admin"><span class="nav-icono">🛠️</span><span class="nav-texto">Admin</span></button>
+  </nav>
+
+  <!-- SUBIDA DE NIVEL (reparto de puntos libres) -->
+  <div id="subida-nivel-modal" class="modal oculto" role="dialog" aria-modal="true" aria-label="Subida de nivel"></div>
+
+  <!-- COMBATE (modal a pantalla completa) -->
+  <div id="combate-modal" class="modal oculto" role="dialog" aria-modal="true"></div>
+
+  <!-- MENSAJES -->
+  <div id="mensajes" class="mensajes" aria-live="polite"></div>
+
+  <!-- EVOLUCIÓN: vídeo a pantalla completa con su sonido original -->
+  <div id="evolucion-overlay" class="evolucion-overlay oculto" role="dialog" aria-modal="true" aria-label="Evolución de Nimbu">
+    <video id="evolucion-video" class="evolucion-video" src="assets/animaciones/evolucion_nimbu.mp4" preload="auto" playsinline></video>
+    <button id="evolucion-saltar" class="evolucion-saltar" type="button">Saltar ▸</button>
+  </div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="js/principal.js"></script>
+</body>
+</html>

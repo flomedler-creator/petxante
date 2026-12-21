@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo claro de la app (detrás de las barras del sistema en modo edge-to-edge). -->
+    <color name="petxante_fondo">#FFF7FB</color>
+</resources>
