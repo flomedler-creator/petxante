@@ -1,3 +1,0 @@
-INTERNAL SUPERVISOR NOTE
-Baseline audit completed before continuing the 0.18.0 overhaul.
-No code changes have been applied yet.
